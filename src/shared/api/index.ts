@@ -1,0 +1,8 @@
+export const API_CONFIG = {
+  BASE_URL: 'https://rickandmortyapi.com/api',
+  ENDPOINTS: {
+    CHARACTERS: '/character',
+    EPISODES: '/episode',
+    LOCATIONS: '/location',
+  },
+} as const
